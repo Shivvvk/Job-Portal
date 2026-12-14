@@ -165,12 +165,3 @@ A related infrastructure and DevOps project explores containerization, deploymen
 
 Suggestions, bug reports and improvement ideas are welcome through GitHub Issues and Pull Requests.
 
-## 👨‍💻 Developer
-
-Developed by Shiv Kumar.
-
-[GitHub Profile](https://github.com/Shivvvk)
-
----
-
-⭐ If you find this project useful, consider starring the repository.
