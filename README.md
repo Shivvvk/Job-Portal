@@ -150,16 +150,15 @@ A related infrastructure and DevOps project explores containerization, deploymen
 - Application Deployment
 - Debugging and Problem Solving
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
-- Advanced job search and filtering.
-- AI-powered job recommendations.
-- Resume analysis and job matching.
-- Email notifications.
-- Enhanced application tracking.
-- Automated unit and integration testing.
-- Improved security and performance.
-- Expanded CI/CD automation.
+- AI-powered job recommendations
+- Automated resume screening
+- Advanced job search and filtering
+- Real-time application notifications
+- Recruiter analytics dashboard
+- Automated testing and CI/CD integration
+
 
 ## 🤝 Contributions
 
